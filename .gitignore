@@ -336,6 +336,7 @@ cython_debug/
 
 # vscode
 .vscode/
+.idea
 
 # pixi environments
 .pixi
